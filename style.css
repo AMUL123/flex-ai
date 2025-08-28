@@ -1,0 +1,225 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.main-container {
+    /* border: 2px solid rebeccapurple; */
+    width: 100%;
+    height: 450px;
+    background-image: url("./images/pexels-apasaric-325185.jpg");
+    background-size: cover;
+    /* Makes the image cover the div */
+    background-position: center;
+    /* Keeps image centered */
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.icons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.cricon {
+    width: 30px;
+    /* border: 2px solid red; */
+    height: 30px;
+    display: flex;
+    align-items: center;
+    border-radius: 50%;
+    justify-content: center;
+    margin-top: 10px;
+    background-color: #fff;
+}
+
+.head {
+    width: 60%;
+    /* border: 2px solid red; */
+    height: 55px;
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff;
+}
+
+.head1 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.head1 h1 {
+    color: red;
+    font-size: 20px
+}
+
+.head1 #logo {
+    width: 50px;
+    /* border: 2px solid red; */
+    height: 55px;
+}
+
+#product {
+    width: inherit;
+    height: 100%;
+}
+
+.head2 {
+    margin-right: 20px;
+}
+
+.head2 ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding-left: 50px;
+}
+
+.head2 ul a {
+    text-decoration: none;
+    color: #000;
+    /* background-color: green; */
+    position: relative;
+    display: inline-block;
+}
+
+.head2 a::after {
+    content: "";
+    position: absolute;
+    height: 2px;
+    width: 100%;
+    top: -20px;
+    left: 0;
+    background-color: red;
+    transform: scaleX(0);
+    transition: transform 0.3s ease-in-out;
+    transform-origin: left;
+}
+
+.head2 a:hover::after {
+    transform: scaleX(1);
+
+}
+
+.head2 a:hover {
+    color: red;
+}
+.studio {
+    display: flex;
+    flex-direction: column;
+    margin-top: 200px;
+    align-items: center;
+   
+}
+.studio p {
+    margin-top: 5px;
+    font-size: small;
+}
+.studio button {
+    background-color: red;
+    color: white;
+    padding: 8px 30px;
+    border: none;
+    border-radius: 6px;
+}
+.service {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.threecir {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+.point {
+    width: 10px;
+    height: 10px;
+    background-color: #6d6868;
+    border-radius: 50%;
+}
+#point1 {
+    background-color: black;
+}
+#our {
+    font-size: medium;
+    font-weight: 400;
+    text-decoration: underline;
+}
+#ourpa {
+    font-size: 12px;
+    font-weight: 200;
+    color: #6d6868;
+    margin-top: 5px;
+}
+.graph {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 250px;
+    /* border: 2px solid black; */
+    margin: 10px;
+    margin-bottom: 40px;
+}
+.sector {
+    /* border: 2px solid green; */
+    width: 250px;
+    height: 250px;
+    background-color: #00f064;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+}
+#sec1 {
+    background-color: #0ebd9a;
+    
+}
+#sec2{
+    background-color: orangered;
+}
+#sec3 {
+    background-color: rgb(57, 57, 231);
+}
+.lifo {
+    /* border: 2px solid red; */
+    width: 100%;
+    height: 450px;
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.row {
+    /* border: 2px solid green; */
+    width: 100%;
+    height: 225px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    
+}
+.parts {
+    width: 230px;
+    height: 100%;
+    /* border: 2px solid red; */
+}
+#fitinto {
+    width: inherit;
+    height: inherit;
+}
